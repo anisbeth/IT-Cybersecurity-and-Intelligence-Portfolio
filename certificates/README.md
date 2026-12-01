@@ -11,3 +11,4 @@
 | **[Splunk Search Expert 103](https://coursera.org/share/e020a575a009d05e108222c986859755)** | Coursera | 2026 |
 | **[Microsoft Cybersecurity Analyst](https://coursera.org/share/3e5f93c72793ece27f68245050b39b88)** | Coursera | 2026 |
 | **[Google Cybersecurity](https://coursera.org/share/d2bae57fe1de2955799daa3fca2e7ded)** | Coursera | 2026 |
+| **[PwC Cyber Security Consulting Job Simulation](pwc-cyber-security-consulting-forage.pdf)** | Forage (PwC US) | 2026 |
