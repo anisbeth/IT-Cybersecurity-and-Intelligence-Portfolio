@@ -12,6 +12,7 @@ This repository documents my transition into cyber threat intelligence: hands-on
 | P003 | [Wireshark for Packet Capture: Analyzing Web Traffic](projects/wireshark-web-traffic/) | HTTP/DNS troubleshooting, capture filters, TCP performance analysis | Wireshark, Ubuntu, Chrome | Oct 2026 |
 | P004 | [TCPDump: Building a Logging Tool](projects/tcpdump-logging-tool/) | CLI packet capture, Bash scripting, log rotation, TLS decryption | tcpdump, Bash, Wireshark, Azure VM | Oct 2026 |
 | P005 | [PwC Cyber Security Consulting: SOX Controls Assessment](projects/pwc-cyber-security-consulting/) | SOX risk assessment, ITGC testing (design and operating effectiveness), audit walkthroughs, NIST SDLC gap analysis | Excel, PowerPoint | Dec 2026 |
+| P006 | [Mastercard Cybersecurity: Phishing Simulation & Awareness Training](projects/mastercard-phishing-simulation/) | Phishing simulation design, security awareness training, results analysis, data interpretation | PowerPoint | Dec 2026 |
 
 ## Learning Roadmap
 My planned path from OSINT analysis to cyber threat intelligence. Each item will become a
