@@ -1,6 +1,7 @@
 # TCS Cybersecurity: IAM Readiness, Solution Design, and Implementation Plan
 
-- **Program:** Tata Consultancy Services (TCS) *Cybersecurity* job simulation on Forage (December 2026)
+- **Program:** Tata Consultancy Services (TCS) *Cybersecurity Analyst* job simulation on Forage (December 2026)
+- **Certificate:** [View certificate of completion](../../certificates/tcs-cybersecurity-analyst-forage.pdf)
 - **Role:** IAM developer on TCS's identity and access management (IAM) team
 - **Tools:** Microsoft Word, Microsoft PowerPoint, Graphviz (architecture diagram)
 - **Frameworks and standards:** NIST SP 800-63 (digital identity), NIST SP 800-207 (Zero Trust), NIST Cybersecurity Framework, SAML 2.0, OpenID Connect, SCIM 2.0
