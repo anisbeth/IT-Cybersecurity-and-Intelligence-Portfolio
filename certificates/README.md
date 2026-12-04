@@ -13,3 +13,4 @@
 | **[Google Cybersecurity](https://coursera.org/share/d2bae57fe1de2955799daa3fca2e7ded)** | Coursera | 2026 |
 | **[PwC Cyber Security Consulting Job Simulation](pwc-cyber-security-consulting-forage.pdf)** | Forage (PwC US) | 2026 |
 | **[Mastercard Cybersecurity Job Simulation](mastercard-cybersecurity-forage.pdf)** | Forage (Mastercard) | 2026 |
+| **[Deloitte Australia Cyber Job Simulation](deloitte-cyber-forage.pdf)** | Forage (Deloitte Australia) | 2026 |
