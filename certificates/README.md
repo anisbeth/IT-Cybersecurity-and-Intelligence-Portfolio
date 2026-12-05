@@ -14,3 +14,4 @@
 | **[PwC Cyber Security Consulting Job Simulation](pwc-cyber-security-consulting-forage.pdf)** | Forage (PwC US) | 2026 |
 | **[Mastercard Cybersecurity Job Simulation](mastercard-cybersecurity-forage.pdf)** | Forage (Mastercard) | 2026 |
 | **[TCS Cybersecurity Analyst Job Simulation](tcs-cybersecurity-analyst-forage.pdf)** | Forage (Tata Consultancy Services) | 2026 |
+| **[Datacom Cyber Security Operations Job Simulation](datacom-cyber-security-operations-forage.pdf)** | Forage (Datacom) | 2026 |

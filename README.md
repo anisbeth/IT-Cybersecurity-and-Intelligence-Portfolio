@@ -14,6 +14,7 @@ This repository documents my transition into cyber threat intelligence: hands-on
 | P005 | [PwC Cyber Security Consulting: SOX Controls Assessment](projects/pwc-cyber-security-consulting/) | SOX risk assessment, ITGC testing (design and operating effectiveness), audit walkthroughs, NIST SDLC gap analysis | Excel, PowerPoint | Dec 2026 |
 | P006 | [Mastercard Cybersecurity: Phishing Simulation & Awareness Training](projects/mastercard-phishing-simulation/) | Phishing simulation design, security awareness training, results analysis, data interpretation | PowerPoint | Dec 2026 |
 | P007 | [TCS Cybersecurity: IAM Readiness, Solution Design & Implementation Plan](projects/tcs-iam-implementation/) | IAM readiness assessment, RBAC and least-privilege design, MFA/SSO strategy, implementation and integration planning | Word, PowerPoint | Dec 2026 |
+| P009 | [Datacom Cyber Security Operations: Ransomware Breach Report & Risk Assessment](projects/datacom-cyber-security-operations/) | Breach impact analysis, attack chain reconstruction, MITRE ATT&CK mapping, threat and vulnerability identification, inherent and residual risk rating | Word, MITRE ATT&CK | Dec 2026 |
 
 ## Learning Roadmap
 My planned path from OSINT analysis to cyber threat intelligence. Each item will become a
